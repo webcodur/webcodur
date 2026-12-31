@@ -19,5 +19,5 @@ Building **[feelandnote.com](https://feelandnote.com)** — a cultural archive o
 #### Links
 
 - Website: [feelandnote.com](https://feelandnote.com)
-- YouTube: [@필앤노트](https://www.youtube.com/channel/UCHl1w4u4br-Wt3WjiPBXn2Q) · [@feelandnote-en](https://www.youtube.com/channel/UC9gpAfGsqcPG_XD7fSKDM7g)
+- YouTube: [@필앤노트](https://www.youtube.com/@%ED%95%84%EC%95%A4%EB%85%B8%ED%8A%B8)
 - Contact: `feelandnote@gmail.com`
